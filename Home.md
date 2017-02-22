@@ -155,11 +155,11 @@ Values ​​accepted: "AND / OR"
 Required: No.
 
 <Assembly>. Indicates the name of the assembly containing the method to execute.
-For example: "C: \ Encamina.CRM.Ignore.Me.dll"
+For example: "C:\CRM.Ignore.Me.dll"
 Required: Yes.
 
 <TypeName>. Indicates the name of the type with the method to execute.
-For example: "Encamina.CRM.Ignore.Me.TestAssembly"
+For example: "CRM.Ignore.Me.TestAssembly"
 Required: Yes.
 
 <Method>. Indicates the name of the method to execute.
@@ -213,7 +213,7 @@ Accepted values: ODBC, OLEDB, MSCRM12, MSCRM30, MSCRM40.
 Required: Yes.
 Note: ODBC is any database accessible via ODBC drivers.
 OLEDB is any database accessible via OLEDB drivers.
-Encamina.Synchro has been tested on MS Access, MS SQL Server and mySQL databases.
+XMLSynchro has been tested on MS Access, MS SQL Server and mySQL databases.
 MSCRM12 is Microsoft Dynamics CRM 1.2.
 MSCRM30 is Microsoft Dynamics CRM 3.0.
 MSCRM40 is Microsoft Dynamics CRM 4.0.
@@ -263,7 +263,7 @@ Default: "********"
 Required: No.
 
 (SysA) OrganizationName. Name of the system organization A.
-For example: "ENCAMINA"
+For example: "organizationA"
 Required: Yes For MS CRM 4.0, Enterprise version and with more than one company on the server.
 
 (SysA) ConnectionString. Connection string to system B.
@@ -460,7 +460,7 @@ Default: "false".
 
 
 SMTPServer. Name or IP address of an SMTP server for sending mail.
-For example: "mail.encamina.com"
+For example: "mail.domain.com"
 Required: No.
 
 SMTPServerPort. SMTP server port for sending emails.
@@ -476,11 +476,11 @@ For example: "******"
 Required: No.
 
 SMTPSenderEmail. Account for the sending of emails.
-For example: "jribes@encamina.com".
+For example: "juan.ribes@domain.com".
 Required: No.
 
 AdminEmail. User account that receives the error or warning emails sent by the system.
-For example "administracioncrm@encamina.com".
+For example "admin_crm@domain.com".
 Required: No.
 
 -->
@@ -506,8 +506,8 @@ SUBSTITUTE Key and KeyType, KeyInOtherSys and KeyInOtherSysType
 			<ExecutesIf>
 				<Condition>
 					<Operation>AND</Operation>
-					<Assembly>Encamina.CRM.Core.Alentis.dll</Assembly>
-					<TypeName>Encamina.CRM.Core.Alentis.Account</TypeName>
+					<Assembly>CRM.Core.Alentis.dll</Assembly>
+					<TypeName>CRM.Core.Alentis.Account</TypeName>
 					<Method>InsertAccountIf</Method>
 					<Parameters>
 						<Parameter>
@@ -524,8 +524,8 @@ SUBSTITUTE Key and KeyType, KeyInOtherSys and KeyInOtherSysType
 				</Condition>
 				<Condition>
 					<Operation>AND</Operation>
-					<Assembly>Encamina.CRM.Core.Alentis.dll</Assembly>
-					<TypeName>Encamina.CRM.Core.Alentis.Account</TypeName>
+					<Assembly>CRM.Core.Alentis.dll</Assembly>
+					<TypeName>CRM.Core.Alentis.Account</TypeName>
 					<Method>InsertAccountWhen</Method>
 					<Comparison>equals</Comparison>
 					<Returns>true</Returns>
@@ -567,17 +567,17 @@ SUBSTITUTE Key and KeyType, KeyInOtherSys and KeyInOtherSysType
 		<DebugInfo>
 			<Log2FileLog>true</Log2FileLog>
 			<Log2EventLog>true</Log2EventLog>
-			<LogFilePath>C:\Program Files\ENCAMINA\XMLSynchro\Logs\</LogFilePath>
+			<LogFilePath>C:\Program Files\XMLSynchro\Logs\</LogFilePath>
 			<LogLevel>Error</LogLevel>
 			<LogPeriodMode>Information</LogPeriodMode>
 			<EmailLog2Admin>true</EmailLog2Admin>
-			<SMTPServer>mail.encamina.com</SMTPServer>
+			<SMTPServer>mail.domaincom</SMTPServer>
 			<SMTPServerPort>25</SMTPServerPort>
 			<SMTPSenderUserName>jribes</SMTPSenderUserName>
 			<SMTPSenderPassword>="********"</SMTPSenderPassword>
-			<SMTPSenderEmail>jribes@encamina.com</SMTPSenderEmail>
+			<SMTPSenderEmail>jribes@domain.com</SMTPSenderEmail>
 			<SMTPFrom>Administrador CRM</SMTPFrom>
-			<AdminEmail>jribes@encamina.com</AdminEmail>
+			<AdminEmail>jribes@domain.com</AdminEmail>
 		</DebugInfo>
 	</Configuration>
 	<!-- 
